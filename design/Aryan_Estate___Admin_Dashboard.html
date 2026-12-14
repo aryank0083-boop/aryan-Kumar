@@ -1,0 +1,373 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard — ARYAN ESTATE</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="093697fdab5b0404===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'gold': '#C89D28',
+        'gold-surface': '#FFEFD2',
+        'on-gold-surface': '#3F2E00',
+        'forest': '#0F3D2E',
+        'on-forest': '#FFFFFF',
+        'whatsapp': '#15803D',
+        'on-whatsapp': '#FFFFFF',
+        'light-primary': '#00261A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F3D2E',
+        'light-on-primary-container': '#BEEDD7',
+        'light-secondary': '#775A00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FECE56',
+        'light-on-secondary-container': '#3F2E00',
+        'light-tertiary': '#3A1512',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#542A26',
+        'light-on-tertiary-container': '#FFDAD6',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F9FAF7',
+        'light-on-background': '#1A1C1B',
+        'light-surface': '#F9FAF7',
+        'light-surface-dim': '#D9DAD7',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F4F1',
+        'light-surface-container': '#EDEEEB',
+        'light-surface-container-high': '#E8E8E5',
+        'light-surface-container-highest': '#E2E3E0',
+        'light-on-surface': '#1A1C1B',
+        'light-surface-variant': '#DCE4DE',
+        'light-on-surface-variant': '#414944',
+        'light-outline': '#717974',
+        'light-outline-variant': '#C0C8C3',
+        'light-inverse-surface': '#2F312F',
+        'light-inverse-on-surface': '#F0F1EE',
+        'light-inverse-primary': '#A2D1BB',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#A2D1BB',
+        'dark-on-primary': '#073829',
+        'dark-primary-container': '#0F3D2E',
+        'dark-on-primary-container': '#BEEDD7',
+        'dark-secondary': '#EFC04A',
+        'dark-on-secondary': '#3F2E00',
+        'dark-secondary-container': '#B48B12',
+        'dark-on-secondary-container': '#251A00',
+        'dark-tertiary': '#F7B7B0',
+        'dark-on-tertiary': '#4D2521',
+        'dark-tertiary-container': '#542A26',
+        'dark-on-tertiary-container': '#FFDAD6',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#111412',
+        'dark-on-background': '#E2E3E0',
+        'dark-surface': '#111412',
+        'dark-surface-dim': '#111412',
+        'dark-surface-bright': '#373A38',
+        'dark-surface-container-lowest': '#0C0F0D',
+        'dark-surface-container-low': '#1A1C1B',
+        'dark-surface-container': '#1E201F',
+        'dark-surface-container-high': '#282A29',
+        'dark-surface-container-highest': '#333534',
+        'dark-on-surface': '#E2E3E0',
+        'dark-surface-variant': '#414944',
+        'dark-on-surface-variant': '#C0C8C3',
+        'dark-outline': '#8A938D',
+        'dark-outline-variant': '#414944',
+        'dark-inverse-surface': '#E2E3E0',
+        'dark-inverse-on-surface': '#2F312F',
+        'dark-inverse-primary': '#3B6756',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Raleway:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased min-h-screen">
+  <div class="min-h-screen flex flex-col max-w-md mx-auto bg-light-surface relative">
+
+    <!-- Contextual Admin Header -->
+    <header class="sticky top-0 z-30 bg-light-primary text-light-on-primary px-page-margin py-gutter-sm border-b border-gold shadow-sm">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm min-w-0">
+          <a href="../home/AryanEstateHome.html" aria-label="Back to Home" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-primary-container text-light-on-primary shrink-0">
+            <span class="material-symbols-outlined text-[20px]">arrow_back</span>
+          </a>
+          <div class="min-w-0">
+            <h1 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-primary truncate">Admin Dashboard</h1>
+            <p data-design-text-token="label-sm" class="font-label text-label-sm text-gold truncate">Aryan Kumar · aryank0083@gmail.com</p>
+          </div>
+        </div>
+        <span data-design-text-token="label-sm" class="px-gutter-sm py-gutter-xs rounded-full bg-gold text-on-gold-surface font-label text-label-sm shrink-0">Verified Admin</span>
+      </div>
+    </header>
+
+    <main class="flex-1 flex flex-col gap-gutter-md px-page-margin pt-gutter-md pb-24">
+
+      <!-- KPI Overview Grid -->
+      <section aria-label="Platform metrics" class="grid grid-cols-2 gap-gutter-sm">
+        <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs shadow-sm">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Total Listings</span>
+          <span id="kpi-listings" data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-light-primary tabular-nums">18</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">4 Featured Active</span>
+        </div>
+        <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs shadow-sm">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">WhatsApp Enquiries</span>
+          <span data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-light-primary tabular-nums">42</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-whatsapp">+9 Today</span>
+        </div>
+      </section>
+
+      <!-- Pending Approvals Queue -->
+      <section aria-label="Pending property approvals" class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary">Pending Approvals</h2>
+          <span id="pending-count" data-design-text-token="label-md" class="px-gutter-sm py-gutter-xs rounded-full bg-gold-surface text-on-gold-surface font-label text-label-md tabular-nums">2 Pending</span>
+        </div>
+
+        <div id="approval-queue" class="flex flex-col gap-gutter-sm"></div>
+      </section>
+
+      <!-- Manage Active & Featured Properties -->
+      <section aria-label="Manage active properties" class="flex flex-col gap-gutter-sm">
+        <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary">Manage Listings</h2>
+        <div id="admin-listings" class="flex flex-col gap-gutter-sm"></div>
+      </section>
+
+      <!-- Recent Customer Enquiries -->
+      <section aria-label="Customer enquiries" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm shadow-sm">
+        <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-primary">Recent Enquiries</h2>
+        <div class="flex items-center justify-between py-gutter-xs border-b border-light-outline-variant">
+          <div>
+            <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Rajesh Sharma</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Interested in ₹40,000 / Gaj Plot · 200 Gaj</p>
+          </div>
+          <a href="https://wa.me/916396437898" target="_blank" rel="noopener noreferrer" class="px-gutter-sm py-gutter-xs rounded bg-whatsapp text-on-whatsapp font-label text-label-sm">Reply</a>
+        </div>
+        <div class="flex items-center justify-between py-gutter-xs">
+          <div>
+            <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Priya Verma</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Site visit for Emerald Crown Villa</p>
+          </div>
+          <a href="tel:+916396437898" class="px-gutter-sm py-gutter-xs rounded bg-light-primary text-light-on-primary font-label text-label-sm">Call</a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Bottom Navigation Shell -->
+    <nav aria-label="Primary navigation" class="fixed bottom-0 left-0 right-0 max-w-md mx-auto z-40 bg-light-surface-container-lowest border-t border-light-outline-variant px-gutter-sm py-gutter-xs shadow-lg">
+      <ul class="grid grid-cols-5 items-center">
+        <li>
+          <a href="../home/AryanEstateHome.html" class="w-full flex flex-col items-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant font-label text-label-sm">
+            <span class="material-symbols-outlined text-[22px]">home</span>
+            <span data-design-text-token="label-sm">Home</span>
+          </a>
+        </li>
+        <li>
+          <a href="../buy/AryanEstateBuy.html" class="w-full flex flex-col items-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant font-label text-label-sm">
+            <span class="material-symbols-outlined text-[22px]">real_estate_agent</span>
+            <span data-design-text-token="label-sm">Buy</span>
+          </a>
+        </li>
+        <li>
+          <a href="../sell/AryanEstateSell.html" class="w-full flex flex-col items-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant font-label text-label-sm">
+            <span class="material-symbols-outlined text-[22px]">add_circle</span>
+            <span data-design-text-token="label-sm">Sell</span>
+          </a>
+        </li>
+        <li>
+          <a href="../rent/AryanEstateRent.html" class="w-full flex flex-col items-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant font-label text-label-sm">
+            <span class="material-symbols-outlined text-[22px]">key</span>
+            <span data-design-text-token="label-sm">Rent</span>
+          </a>
+        </li>
+        <li>
+          <a href="AryanEstateAdmin.html" aria-current="page" class="w-full flex flex-col items-center gap-gutter-xs py-gutter-xs text-light-primary font-label text-label-sm">
+            <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;">admin_panel_settings</span>
+            <span data-design-text-token="label-sm">Admin</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+
+  <script>
+    (function () {
+      var pending = [
+        { id: "SUB-01", title: "150 Gaj East-Facing Plot", owner: "Vikram Singh", price: "₹40,000 / Gaj", city: "Noida Sector 150" },
+        { id: "SUB-02", title: "2 BHK Builder Floor", owner: "Neha Gupta", price: "₹58 Lakh", city: "Dwarka, Delhi" }
+      ];
+
+      var activeListings = [
+        { id: "AE-101", title: "Aryan Dream House Plot", price: "₹40,000 / Gaj", featured: true },
+        { id: "AE-102", title: "Emerald Crown Villa", price: "₹1.85 Cr", featured: true },
+        { id: "AE-103", title: "Royal Crest 3 BHK", price: "₹92 Lakh", featured: false }
+      ];
+
+      function renderAdmin() {
+        var qEl = document.getElementById("approval-queue");
+        document.getElementById("pending-count").textContent = pending.length + " Pending";
+        qEl.innerHTML = "";
+        if (pending.length === 0) {
+          qEl.innerHTML = '<div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md text-center font-body text-body-sm text-light-on-surface-variant">All submissions reviewed.</div>';
+        } else {
+          pending.forEach(function (sub, idx) {
+            var card = document.createElement("div");
+            card.className = "bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm shadow-sm";
+            card.innerHTML =
+              '<div class="flex items-start justify-between gap-gutter-sm">' +
+                '<div>' +
+                  '<h3 data-design-text-token="title-md" class="font-title text-title-md text-light-primary">' + sub.title + '</h3>' +
+                  '<p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">' + sub.owner + ' · ' + sub.city + '</p>' +
+                '</div>' +
+                '<span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary tabular-nums">' + sub.price + '</span>' +
+              '</div>' +
+              '<div class="grid grid-cols-2 gap-gutter-sm">' +
+                '<button type="button" data-approve="' + idx + '" class="min-h-9 rounded bg-light-primary text-light-on-primary font-label text-label-md">Approve</button>' +
+                '<button type="button" data-reject="' + idx + '" class="min-h-9 rounded bg-light-error-container text-light-on-error-container font-label text-label-md">Reject</button>' +
+              '</div>';
+            qEl.appendChild(card);
+          });
+        }
+
+        var lEl = document.getElementById("admin-listings");
+        lEl.innerHTML = "";
+        activeListings.forEach(function (item, idx) {
+          var row = document.createElement("div");
+          row.className = "bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-sm flex items-center justify-between gap-gutter-sm";
+          row.innerHTML =
+            '<div class="min-w-0">' +
+              '<p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface truncate">' + item.title + '</p>' +
+              '<p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">' + item.price + '</p>' +
+            '</div>' +
+            '<div class="flex items-center gap-gutter-xs shrink-0">' +
+              '<button type="button" data-feat="' + idx + '" class="px-gutter-sm py-gutter-xs rounded-full font-label text-label-sm ' + (item.featured ? 'bg-gold text-on-gold-surface' : 'bg-light-surface-container text-light-on-surface-variant') + '">' + (item.featured ? 'Featured' : 'Standard') + '</button>' +
+              '<button type="button" data-del="' + idx + '" aria-label="Delete listing" class="w-8 h-8 rounded-full bg-light-error-container text-light-on-error-container flex items-center justify-center">' +
+                '<span class="material-symbols-outlined text-[16px]">delete</span>' +
+              '</button>' +
+            '</div>';
+          lEl.appendChild(row);
+        });
+      }
+
+      document.addEventListener("click", function (e) {
+        var app = e.target.closest("[data-approve]");
+        if (app) {
+          var i = Number(app.getAttribute("data-approve"));
+          var item = pending.splice(i, 1)[0];
+          if (item) activeListings.unshift({ id: item.id, title: item.title, price: item.price, featured: false });
+          renderAdmin();
+          return;
+        }
+        var rej = e.target.closest("[data-reject]");
+        if (rej) {
+          pending.splice(Number(rej.getAttribute("data-reject")), 1);
+          renderAdmin();
+          return;
+        }
+        var feat = e.target.closest("[data-feat]");
+        if (feat) {
+          var fIdx = Number(feat.getAttribute("data-feat"));
+          activeListings[fIdx].featured = !activeListings[fIdx].featured;
+          renderAdmin();
+          return;
+        }
+        var del = e.target.closest("[data-del]");
+        if (del) {
+          activeListings.splice(Number(del.getAttribute("data-del")), 1);
+          renderAdmin();
+        }
+      });
+
+      renderAdmin();
+    })();
+  </script>
+
+
+</body></html>

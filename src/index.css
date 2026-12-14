@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gold: #C89D28;
+  --color-gold-surface: #FFEFD2;
+  --color-on-gold-surface: #3F2E00;
+  --color-forest: #0F3D2E;
+  --color-on-forest: #FFFFFF;
+  --color-whatsapp: #15803D;
+  --color-on-whatsapp: #FFFFFF;
+
+  --color-primary: #00261A;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #0F3D2E;
+  --color-on-primary-container: #BEEDD7;
+  --color-secondary: #775A00;
+  --color-on-secondary: #FFFFFF;
+  --color-secondary-container: #FECE56;
+  --color-on-secondary-container: #3F2E00;
+
+  --color-error: #BA1A1A;
+  --color-on-error: #FFFFFF;
+  --color-error-container: #FFDAD6;
+  --color-on-error-container: #93000A;
+
+  --color-surface: #F9FAF7;
+  --color-surface-dim: #D9DAD7;
+  --color-surface-lowest: #FFFFFF;
+  --color-surface-low: #F3F4F1;
+  --color-surface-container: #EDEEEB;
+  --color-surface-high: #E8E8E5;
+  --color-surface-highest: #E2E3E0;
+  --color-surface-variant: #DCE4DE;
+  --color-on-surface: #1A1C1B;
+  --color-on-surface-variant: #414944;
+  --color-outline: #717974;
+  --color-outline-variant: #C0C8C3;
+
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-headline: "Playfair Display", Georgia, serif;
+  --font-title: "Raleway", system-ui, sans-serif;
+  --font-body: "Raleway", system-ui, sans-serif;
+  --font-label: "Raleway", system-ui, sans-serif;
+  --font-mono: "Source Code Pro", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-surface);
+    color: var(--color-on-surface);
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "ARYAN ESTATE",
+  "description": "ARYAN ESTATE — Your Property, Our Priority. Buy, sell, and rent residential plots, luxury villas, apartments, and commercial spaces across Noida, Gurugram, Delhi NCR, and Jaipur.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
